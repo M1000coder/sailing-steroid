@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Hull speed",
+    "unit": "knots",
+    "fields": [
+      {
+        "label": "Waterline (m)",
+        "default": 9.0
+      }
+    ],
+    "expr": "2.43*sqrt(a)"
+  },
+  {
+    "name": "Sail area ratio",
+    "unit": "ratio",
+    "fields": [
+      {
+        "label": "Sail area (m\u00b2)",
+        "default": 55.0
+      },
+      {
+        "label": "Displacement (kg)",
+        "default": 4500.0
+      }
+    ],
+    "expr": "a/(b/1000)**(2/3)"
+  },
+  {
+    "name": "Anchor chain scope",
+    "unit": "m chain",
+    "fields": [
+      {
+        "label": "Depth (m)",
+        "default": 6.0
+      },
+      {
+        "label": "Freeboard (m)",
+        "default": 1.2
+      },
+      {
+        "label": "Scope ratio",
+        "default": 5.0
+      }
+    ],
+    "expr": "(a+b)*c"
+  },
+  {
+    "name": "Fuel range",
+    "unit": "nautical miles",
+    "fields": [
+      {
+        "label": "Tank (L)",
+        "default": 80.0
+      },
+      {
+        "label": "Use (L/h)",
+        "default": 3.0
+      },
+      {
+        "label": "Speed (kn)",
+        "default": 6.0
+      }
+    ],
+    "expr": "a/b*c"
+  },
+  {
+    "name": "Passage time",
+    "unit": "hours",
+    "fields": [
+      {
+        "label": "Distance (nm)",
+        "default": 42.0
+      },
+      {
+        "label": "Speed (kn)",
+        "default": 5.5
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "VMG upwind",
+    "unit": "knots",
+    "fields": [
+      {
+        "label": "Boat speed (kn)",
+        "default": 6.0
+      },
+      {
+        "label": "Angle to wind (\u00b0)",
+        "default": 45.0
+      }
+    ],
+    "expr": "a*cos(b*pi/180)"
+  },
+  {
+    "name": "Reefing wind guide",
+    "unit": "knots",
+    "fields": [
+      {
+        "label": "Full sail limit (kn)",
+        "default": 18.0
+      },
+      {
+        "label": "Reef reduction (%) ",
+        "default": 25.0
+      }
+    ],
+    "expr": "a*(1+b/100)"
+  },
+  {
+    "name": "Battery days at anchor",
+    "unit": "days",
+    "fields": [
+      {
+        "label": "Battery (Ah)",
+        "default": 200.0
+      },
+      {
+        "label": "Use (Ah/day)",
+        "default": 55.0
+      },
+      {
+        "label": "Usable (%) ",
+        "default": 50.0
+      }
+    ],
+    "expr": "a*c/100/b"
+  },
+  {
+    "name": "Mooring cost split",
+    "unit": "\u20ac/person",
+    "fields": [
+      {
+        "label": "Night (\u20ac)",
+        "default": 38.0
+      },
+      {
+        "label": "People",
+        "default": 4.0
+      }
+    ],
+    "expr": "a/b"
+  },
+  {
+    "name": "Heel comfort margin",
+    "unit": "degrees",
+    "fields": [
+      {
+        "label": "Limit (\u00b0)",
+        "default": 20.0
+      },
+      {
+        "label": "Current heel (\u00b0)",
+        "default": 13.0
+      }
+    ],
+    "expr": "a-b"
+  },
+  {
+    "name": "Water autonomy",
+    "unit": "days",
+    "fields": [
+      {
+        "label": "Tank (L)",
+        "default": 180.0
+      },
+      {
+        "label": "People",
+        "default": 4.0
+      },
+      {
+        "label": "L/person/day",
+        "default": 12.0
+      }
+    ],
+    "expr": "a/(b*c)"
+  },
+  {
+    "name": "Sail cloth cost",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Area (m\u00b2)",
+        "default": 32.0
+      },
+      {
+        "label": "Price (\u20ac/m\u00b2)",
+        "default": 95.0
+      }
+    ],
+    "expr": "a*b"
+  }
+]
